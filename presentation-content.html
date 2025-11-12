@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Products & Services - Presentation Content</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .presentation-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .slide {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            padding: 60px;
+            min-height: 600px;
+            position: relative;
+        }
+        
+        .slide-number {
+            position: absolute;
+            bottom: 20px;
+            right: 30px;
+            color: #999;
+            font-size: 14px;
+        }
+        
+        .slide h1 {
+            color: #232F3E;
+            font-size: 44px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .slide h2 {
+            color: #666;
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+        
+        .slide h3 {
+            color: #232F3E;
+            font-size: 28px;
+            margin: 30px 0 20px 0;
+        }
+        
+        .divider {
+            height: 4px;
+            background: #FF9900;
+            width: 300px;
+            margin: 30px auto;
+            border-radius: 2px;
+        }
+        
+        .content-section {
+            margin: 40px 0;
+        }
+        
+        .content-section h4 {
+            color: #232F3E;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+        
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        li {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        li:before {
+            content: "●";
+            color: #FF9900;
+            font-size: 20px;
+            position: absolute;
+            left: 0;
+        }
+        
+        .summary-box {
+            background: #232F3E;
+            border: 4px solid #FF9900;
+            border-radius: 8px;
+            padding: 40px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        
+        .summary-box h4 {
+            color: #FF9900;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        
+        .summary-box p {
+            color: white;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        .placeholder-image {
+            background: #F3F3F3;
+            border: 1px solid #CCC;
+            border-radius: 4px;
+            padding: 20px;
+            text-align: center;
+            color: #999;
+            font-size: 14px;
+            margin: 20px 0;
+            min-height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        
+        .placeholder-image span {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        
+        .navigation {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            gap: 10px;
+            z-index: 1000;
+        }
+        
+        .nav-btn {
+            background: #FF9900;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        
+        .nav-btn:hover {
+            background: #ec8b00;
+        }
+        
+        .nav-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+        
+        @media print {
+            .navigation {
+                display: none;
+            }
+            .slide {
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Slide 1 -->
+        <div class="slide" id="slide-1">
+            <h1>Amazon Products & Services</h1>
+            <h2>A Comprehensive Overview</h2>
+            <div class="divider"></div>
+            
+            <div class="content-section">
+                <h4>1. Online Marketplace & Retail</h4>
+                <ul>
+                    <li>Retail Goods: Wide selection including apparel, books, electronics, groceries, health & personal care</li>
+                    <li>Amazon Basics: Own branded product line</li>
+                    <li>Amazon Business: B2B supplies for office, cleaning, and IT products</li>
+                    <li>Whole Foods Market: Chain of supermarkets</li>
+                </ul>
+            </div>
+            
+            <div class="placeholder-image">
+                <span>📦</span>
+                <div>Retail Image Placeholder</div>
+            </div>
+            
+            <div class="slide-number">Slide 1 of 3</div>
+        </div>
+        
+        <!-- Slide 2 -->
+        <div class="slide" id="slide-2">
+            <div class="content-section">
+                <h4>2. Subscriptions & Digital Services</h4>
+                <ul>
+                    <li>Amazon Prime: Free shipping, Prime Video, Prime Music & more benefits</li>
+                    <li>Prime Video: Streaming service with Amazon Studios original content</li>
+                    <li>Amazon Music: Music streaming service</li>
+                    <li>Twitch: Live streaming platform for gaming and entertainment</li>
+                    <li>Goodreads: Social media for book lovers</li>
+                </ul>
+            </div>
+            
+            <div class="placeholder-image">
+                <span>📺</span>
+                <div>Streaming Image Placeholder</div>
+            </div>
+            
+            <div style="height: 2px; background: #FF9900; margin: 40px 0;"></div>
+            
+            <div class="content-section">
+                <h4>3. Devices & Technology</h4>
+                <ul>
+                    <li>Amazon Devices: Echo speakers, Fire tablets/TVs, Kindle e-readers</li>
+                    <li>Alexa: Virtual assistant powering smart devices</li>
+                    <li>AWS: Comprehensive cloud computing services (servers, storage, databases)</li>
+                    <li>AI Services: Amazon Q Developer, machine learning tools</li>
+                    <li>Ring: Video doorbells and home security cameras</li>
+                </ul>
+            </div>
+            
+            <div class="placeholder-image">
+                <span>🔊</span>
+                <div>Devices Image Placeholder</div>
+            </div>
+            
+            <div class="slide-number">Slide 2 of 3</div>
+        </div>
+        
+        <!-- Slide 3 -->
+        <div class="slide" id="slide-3">
+            <div class="content-section">
+                <h4>4. Other Services</h4>
+                <ul>
+                    <li>Amazon Pharmacy: Prescription and over-the-counter medications</li>
+                    <li>Amazon Fresh: Online grocery delivery service</li>
+                    <li>Amazon Game Studios: Video game development</li>
+                </ul>
+            </div>
+            
+            <div class="placeholder-image">
+                <span>🛒</span>
+                <div>Services Image Placeholder</div>
+            </div>
+            
+            <div class="summary-box">
+                <h4>Amazon's Ecosystem</h4>
+                <p>
+                    From e-commerce to cloud computing, streaming to smart devices, 
+                    Amazon has built a comprehensive ecosystem that touches nearly every 
+                    aspect of modern digital life and commerce.
+                </p>
+            </div>
+            
+            <div class="slide-number">Slide 3 of 3</div>
+        </div>
+    </div>
+    
+    <div class="navigation">
+        <button class="nav-btn" onclick="window.print()">🖨️ Print</button>
+        <button class="nav-btn" onclick="window.location.href='view-presentation.html'">← Back</button>
+    </div>
+    
+    <script>
+        // Smooth scroll to slides
+        document.addEventListener('DOMContentLoaded', function() {
+            const slides = document.querySelectorAll('.slide');
+            let currentSlide = 0;
+            
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+                    if (currentSlide < slides.length - 1) {
+                        currentSlide++;
+                        slides[currentSlide].scrollIntoView({ behavior: 'smooth' });
+                    }
+                } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+                    if (currentSlide > 0) {
+                        currentSlide--;
+                        slides[currentSlide].scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

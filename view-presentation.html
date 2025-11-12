@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Products & Services Presentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #232F3E 0%, #37475A 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            max-width: 900px;
+            width: 100%;
+            padding: 40px;
+        }
+        
+        h1 {
+            color: #232F3E;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            color: #666;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.2em;
+        }
+        
+        .divider {
+            height: 4px;
+            background: #FF9900;
+            width: 200px;
+            margin: 20px auto;
+            border-radius: 2px;
+        }
+        
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .option-card {
+            background: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .option-card:hover {
+            border-color: #FF9900;
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(255, 153, 0, 0.2);
+        }
+        
+        .option-card h3 {
+            color: #232F3E;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .option-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #FF9900;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        
+        .btn:hover {
+            background: #ec8b00;
+        }
+        
+        .btn-secondary {
+            background: #232F3E;
+        }
+        
+        .btn-secondary:hover {
+            background: #37475A;
+        }
+        
+        .info-box {
+            background: #fff3cd;
+            border-left: 4px solid #FF9900;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .info-box p {
+            color: #856404;
+            margin: 5px 0;
+        }
+        
+        .file-info {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #e8f4f8;
+            border-radius: 8px;
+        }
+        
+        .file-info strong {
+            color: #232F3E;
+            font-size: 1.1em;
+        }
+        
+        .icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Amazon Products & Services</h1>
+        <p class="subtitle">PowerPoint Presentation Viewer</p>
+        <div class="divider"></div>
+        
+        <div class="file-info">
+            <strong>📄 File:</strong> Amazon_Products_Services.pptx<br>
+            <strong>📍 Location:</strong> /vercel/sandbox/
+        </div>
+        
+        <div class="info-box">
+            <p><strong>ℹ️ How to View Your Presentation:</strong></p>
+            <p>Since we're in a sandbox environment, here are your options to view the PowerPoint:</p>
+        </div>
+        
+        <div class="options">
+            <div class="option-card">
+                <div class="icon">📥</div>
+                <h3>Download & Open</h3>
+                <p>Download the PPTX file and open it with PowerPoint, LibreOffice, or Google Slides</p>
+                <a href="./Amazon_Products_Services.pptx" download class="btn">Download PPTX</a>
+            </div>
+            
+            <div class="option-card">
+                <div class="icon">🌐</div>
+                <h3>Online Viewer</h3>
+                <p>Use an online PowerPoint viewer service</p>
+                <button onclick="openOnlineViewer()" class="btn btn-secondary">Open Viewer</button>
+            </div>
+            
+            <div class="option-card">
+                <div class="icon">📋</div>
+                <h3>View Content</h3>
+                <p>See the presentation content in HTML format</p>
+                <a href="./presentation-content.html" class="btn">View Content</a>
+            </div>
+        </div>
+        
+        <div style="margin-top: 40px; padding: 20px; background: #f8f9fa; border-radius: 8px;">
+            <h3 style="color: #232F3E; margin-bottom: 15px;">📝 Presentation Overview:</h3>
+            <ul style="color: #666; line-height: 2; margin-left: 20px;">
+                <li><strong>Slide 1:</strong> Online Marketplace & Retail</li>
+                <li><strong>Slide 2:</strong> Subscriptions & Digital Services + Devices & Technology</li>
+                <li><strong>Slide 3:</strong> Other Services & Ecosystem Summary</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script>
+        function openOnlineViewer() {
+            const fileUrl = encodeURIComponent(window.location.origin + '/Amazon_Products_Services.pptx');
+            // Try Office Online viewer
+            window.open('https://view.officeapps.live.com/op/view.aspx?src=' + fileUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
